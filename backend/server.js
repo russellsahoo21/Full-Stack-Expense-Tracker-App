@@ -13,7 +13,6 @@ const app = express();
 dotenv.config();
 
 app.use(express.json());
-app.use(cors());
 
 
 const allowedOrigins = [
