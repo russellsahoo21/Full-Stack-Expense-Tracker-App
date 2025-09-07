@@ -4,6 +4,8 @@ import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
 import api from "../utils/axiosInstance";
 import { UserContext } from "./context/userContext";
+import toast from 'react-hot-toast';
+
 
 function Signup() {
     const navigate = useNavigate();
@@ -31,8 +33,8 @@ function Signup() {
 
 
    try {
-    const response = await api.post('http://localhost:5001/api/auth/signup', {name,email,password});
-
+    const response = await api.post('/auth/signup', {name,email,password});
+    toast.success('Signup successful! Please login.');
     console.log('Signup successful:', response.data);
      updateUser(response.data.user);
     // toast.success("Signup successful pls login to continue");
@@ -56,7 +58,7 @@ function Signup() {
   
 
    try {
-    const response = await api.post('http://localhost:5001/api/auth/signin', {email,password});
+    const response = await api.post('/auth/signin', {email,password});
 
     console.log('Signin successful:', response.data);
     updateUser(response.data.user);
@@ -71,6 +73,7 @@ function Signup() {
 
   } catch (error) {
     console.error('Signin error:', error.response?.data || error.message);
+     toast.error('Something went wrong.');
     setErrorMessage(error.response?.data?.message || 'Signup failed');
     // toast.error("Login unsuccessful");
   

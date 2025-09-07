@@ -5,6 +5,7 @@ import "@fortawesome/fontawesome-free/css/all.min.css";
 import Dashboard from './Dashboard/Dashboard1';
 import UserProvider from './context/userContext';
 import LandingPage from './landingPage';
+import { Toaster } from 'react-hot-toast';
 
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
         </Routes>
       </UserProvider>
     </Router>
+    <Toaster position="top-center" reverseOrder={false} />
     </>
   )
 }
