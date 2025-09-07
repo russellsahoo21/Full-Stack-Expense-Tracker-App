@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:5001/api",
+  baseURL: "https://expense-tracker-app-l5n3.onrender.com/api",
 });
 
 // Request interceptor
