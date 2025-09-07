@@ -16,10 +16,19 @@ app.use(express.json());
 app.use(cors());
 
 
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://expense-tracker-app-1-x6hv.onrender.com"
+];
+
 app.use(cors({
-  origin: 'http://localhost:5173', 
-  credentials: true 
+  origin: function (origin, callback) {
+    if (!origin) return callback(null, true); // allow Postman or curl
+    callback(null, allowedOrigins.includes(origin));
+  },
+  credentials: true
 }));
+
 
 
 
