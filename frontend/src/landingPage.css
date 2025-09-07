@@ -1,0 +1,37 @@
+ body {
+            font-family: 'Inter', sans-serif;
+        }
+        .main-hero-bg {
+            background-color: #f7f9fc;
+        }
+        .income-card {
+            background-color: #e5f9e7;
+            border-color: #d1f3d3;
+        }
+        .expenses-card {
+            background-color: #fcebeb;
+            border-color: #f8d2d2;
+        }
+        .savings-card {
+            background-color: #e8f3ff;
+            border-color: #d6eaff;
+        }
+        .feature-card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+        }
+        .cta-bg {
+            background-color: #d62d2d;
+        }
+        .footer-bg {
+            background-color: #2c3e50;
+        }
+        .cta-button {
+            background-color: white;
+            color: #d62d2d;
+            border: 2px solid white;
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: transparent;
+            color: white;
+        }

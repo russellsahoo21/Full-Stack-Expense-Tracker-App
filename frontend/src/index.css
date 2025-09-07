@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden; /* prevent extra scrollbar */
+}
